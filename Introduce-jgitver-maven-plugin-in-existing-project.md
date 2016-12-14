@@ -1,6 +1,6 @@
 Introducing [jgitver-maven-plugin](https://github.com/jgitver/jgitver-maven-plugin) into an existing project is easy.
 
-Let's suppose you use `SNAPSHOTS` for your project and that your latest released version is `2.4.0` thus your master might be `2.4.1-SNAPSHOT` _(see bottom page for a [project example](#project-example)_.
+Let's suppose you use `SNAPSHOTS` for your project and that your latest released version is `2.4.0` thus your master might be `2.4.1-SNAPSHOT` _(see bottom page for a [project example](#project-example))_.
 
 Then introducing [jgitver-maven-plugin](https://github.com/jgitver/jgitver-maven-plugin) is just few steps ahead:
 
