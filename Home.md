@@ -4,6 +4,7 @@ Welcome to the jgitver-maven-plugin wiki!
 
 - [[Starting from scratch|Starting from scratch]]
 - [[Introduce jgitver-maven-plugin in existing project]]
+- [[Use a lightweight tag to change project version]]
 
 # Continuous integration
 
