@@ -8,4 +8,6 @@ Welcome to the jgitver-maven-plugin wiki!
 
 # Continuous integration
 
-- Simple jenkins integration
+- [[native GIT aware CI: travis-ci, circle-ci]]
+- [[jenkins integration: multibranch pipeline]]
+- [[continuous deployment]]
