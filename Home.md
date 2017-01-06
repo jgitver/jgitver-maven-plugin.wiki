@@ -10,5 +10,5 @@ Welcome to the jgitver-maven-plugin wiki!
 
 - [[native GIT aware travis-ci circle-ci]]
 - [[jenkins integration multibranch pipeline]]
-- [[continuous deployment]]
+- [[continuous deployment - semi automated]]
 - [[the ultimate integration]]
