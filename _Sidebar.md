@@ -6,7 +6,7 @@ __Usage guide__
 
 __Continuous integration__
 
-- [[native GIT aware: travis-ci, circle-ci]]
-- [[jenkins integration: multibranch pipeline]]
+- [[native GIT aware travis-ci circle-ci]]
+- [[jenkins integration multibranch pipeline]]
 - [[continuous deployment]]
 - [[the ultimate integration]]

@@ -4,7 +4,7 @@ Some good & easy examples of [travis-ci](https://travis-ci.org/) & [circleci](ht
 
 - [jgitver](https://github.com/jgitver/jgitver)
 - [jgitver-maven-plugin](https://github.com/jgitver/jgitver-maven-plugin)
- 
+
 Have a look at the `.travis.yml` & `circle.yml` files to see how to continuously build projects using [jgitver-maven-plugin](https://github.com/jgitver/jgitver-maven-plugin) on those platforms.
 
 ## Advantages/drawbacks
@@ -14,4 +14,3 @@ Have a look at the `.travis.yml` & `circle.yml` files to see how to continuously
 
 :-1:
 - does not checkout on branches but on SHA1 making jgitver branch qualifiers useless.
-
