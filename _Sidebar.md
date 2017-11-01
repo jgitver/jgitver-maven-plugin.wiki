@@ -10,3 +10,9 @@ __Continuous integration__
 - [[jenkins integration multibranch pipeline]]
 - [[continuous deployment - semi automated]]
 - [[the ultimate integration]]
+
+__Developer & contributions guide__
+
+- [[All contributions are welcome]]
+- [[Code style]]
+- [[How-to write integrations tests]]
