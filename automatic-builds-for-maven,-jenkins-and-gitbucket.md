@@ -96,4 +96,38 @@ Restart/reload nginx: `nginx -s reload`
 Here we will use a default installation of [gitbucket](https://github.com/gitbucket/gitbucket) using version [4.18](https://github.com/gitbucket/gitbucket/releases/tag/4.18.0).
 
 Download gitbucket.war from [4.18](https://github.com/gitbucket/gitbucket/releases/download/4.18.0/gitbucket.war) release.
-Simply start gitbucket: `java -jar gitbucket.war`
+- start gitbucket: `java -jar gitbucket.war`
+- navigate to http://gitbucket.my.pc/
+- connect using `root/root`, then create users:
+  - _ci/ci_: an administrator, will be used from jenkins
+  - _john/j_: a simple user
+  - _bill/b_: another simple user
+
+### jenkins
+
+Download Jenkins and run it using `java -jar jenkins.war --httpPort=8090`
+
+I personally skipped default installation and then manually added:
+- GitHub Branch Source Plugin 2.3.1
+- Pipeline: Basic Steps 2.6
+- Pipeline: Model API 1.2.5
+- Pipeline: Multibranch with defaults 1.1
+- Pipeline: Nodes and Processes 2.17
+- Pipeline: Shared Groovy Libraries 2.9
+- Pipeline: Stage Step 2.3
+
+Configure jenkins:
+
+__Manage Jenkins > Configuration__
+- Jenkins url: http://jenkins.my.pc/
+- Add a Github Enterprise Server:
+  - __API endpoint__: `http://gitbucket.my.pc/api/v3`
+  - __Name__: `Gitbucket local`
+![jenkins configuration](images/jenkins-gitbucket/jenkins-configuration.jpg)
+
+__Manage Jenkins > Global Tool Configuration__
+- Add a git installation, point it to git.exe on your disk. A recent version of git.exe is required, because git.exe will have to follow http redirections ; my version is `2.14.2.windows.2`
+- Add a JDK 1.8 installation, name it `JDK 1.8`
+- Add a Maven 3.3.x installation, name it `Maven 3.3.x`
+![jenkins tools configuration](images/jenkins-gitbucket/jenkins-global-tools.jpg)
+
