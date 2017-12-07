@@ -131,3 +131,27 @@ __Manage Jenkins > Global Tool Configuration__
 - Add a Maven 3.3.x installation, name it `Maven 3.3.x`
 ![jenkins tools configuration](images/jenkins-gitbucket/jenkins-global-tools.jpg)
 
+## Setup
+
+We will use the project [demo-ci-jgitver-maven-plugin](https://github.com/jgitver/demo-ci-jgitver-maven-plugin).
+
+### Gitbucket project creation and setup
+
+Create placeholder project in `John` gitbucket space.
+
+- Connect as `john/j`
+- Create placeholder repository, call it `demo-ci`
+![project creation step 1](images/jenkins-gitbucket/john-project-creation-1.jpg)
+![project creation step 2](images/jenkins-gitbucket/john-project-creation-2.jpg)
+- checkout github project and push it to john space
+````
+git clone https://github.com/jgitver/demo-ci-jgitver-maven-plugin.git demo-ci
+cd demo-ci
+git push http://john:j@gitbucket.my.pc/git/john/demo-ci.git
+````
+- Go to gitbucket project [settings page](http://gitbucket.my.pc/john/demo-ci/settings/hooks), choose "Service Hooks" tab
+- Add a webhook to `http://jenkins.my.pc/github-webhook/`, select "Pull Request" & "Push" events
+![webhook creation](images/jenkins-gitbucket/john-project-webhook.jpg)
+
+
+
