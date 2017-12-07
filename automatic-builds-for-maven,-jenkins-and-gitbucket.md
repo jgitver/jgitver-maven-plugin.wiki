@@ -157,11 +157,14 @@ git push http://john:j@gitbucket.my.pc/git/john/demo-ci.git
 
 - Navigate to jenkins: http://jenkins.my.pc
 - Create a new Job _"demo-ci"_ as a _"Multibranch Pipeline"_
+
 ![create job step 1](images/jenkins-gitbucket/create-job-step-1.jpg)
 - Add a github branch source
+
 ![create job step 2](images/jenkins-gitbucket/create-job-step-2.jpg)
 - Choose "Gitbucket local" server
 - Add Username with password credentials for "ci" user
+
 ![create job step 3](images/jenkins-gitbucket/create-job-step-3.jpg)
 - Enter "john" as owner
 - choose "demo-ci" as repository
@@ -170,12 +173,15 @@ git push http://john:j@gitbucket.my.pc/git/john/demo-ci.git
 In order to have jgitver correctly naming versions for branches and pr, few additional behaviors are required for the git source
 
 - Add a "filter by name" behavior
+
 ![create job step 5](images/jenkins-gitbucket/create-job-step-5.jpg)
 - enter `**` as include filter
 - Add a "Check out to matching local branch" behavior
+
 ![create job step 6](images/jenkins-gitbucket/create-job-step-6.jpg)
 
 Configuration should be
+
 ![create job step 7](images/jenkins-gitbucket/create-job-step-7.jpg)
 
 - Click save, _et voilà_ ! Jenkins discovered the master branch and fired a build for it.
@@ -185,10 +191,34 @@ Configuration should be
 Now as John, create a branch 'br', make a small change (in README.md for example) and commit.
 
 Automatically, Jenkins (via the webhook) will be notified of the commit and will build the 'br' branch.
+
 ![br branch build](images/jenkins-gitbucket/jenkins-branch-br.jpg)
 
 By looking at the build [result](http://jenkins.my.pc/job/demo-ci/job/br/1/console) for the `br` branch, you will see that jgitver correctly calculated the project version.
+
 ![br branch jgitver build](images/jenkins-gitbucket/jenkins-branch-br-jgitver-build.jpg)
 
+### Handling Pull-Requests
 
+As Bill, in gitbucket, fork John repository.
+
+Do a small change and commit (here we added a LICENSE file).
+
+![bill fork](images/jenkins-gitbucket/bill-fork.jpg)
+
+Go to "Pull Request" menu, and create a "Pull Request"
+
+![bill PR](images/jenkins-gitbucket/bill-pr.jpg)
+
+In John view the PR appeared
+
+![john PR](images/jenkins-gitbucket/john-pr.jpg)
+
+Jenkins should have been informed of the PR, and should have built a version for it.
+
+![jenkins PR](images/jenkins-gitbucket/jenkins-pr-build.jpg)
+
+jgitver should have named it accordingly
+
+![jenkins PR](images/jenkins-gitbucket/jenkins-pr-build-jgitver.jpg)
 
