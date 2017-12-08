@@ -9,7 +9,7 @@ __Continuous integration__
 - [[native GIT aware travis-ci circle-ci]]
 - [[jenkins integration multibranch pipeline]]
 - [[continuous deployment - semi automated]]
-- [[the ultimate integration]]
+- [[automatic builds for maven, jenkins and gitbucket]]
 
 __Developer & contributions guide__
 
