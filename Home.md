@@ -12,7 +12,6 @@ Welcome to the jgitver-maven-plugin wiki!
 - [[jenkins integration multibranch pipeline]]
 - [[continuous deployment - semi automated]]
 - [[automatic builds for maven, jenkins and gitbucket]]
-- [[the ultimate integration]]
 
 # Developer & contributions guide
 
