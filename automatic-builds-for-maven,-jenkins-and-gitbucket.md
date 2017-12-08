@@ -222,3 +222,11 @@ jgitver should have named it accordingly
 
 ![jenkins PR](images/jenkins-gitbucket/jenkins-pr-build-jgitver.jpg)
 
+### Disclaimer
+
+with above versions of both Jenkins _(and its plugins)_ & gitbucket, Pull Requests are not built automatically.
+The webhook notification is sent, received by Jenkins **BUT** it does not trigger a build.
+
+As a workaround until it is fixed, one can configure the project in Jenkins to be scanned periodically.
+
+![periodic build](images/jenkins-gitbucket/build-periodically.jpg)
