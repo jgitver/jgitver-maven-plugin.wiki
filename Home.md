@@ -6,6 +6,10 @@ Welcome to the jgitver-maven-plugin wiki!
 - [[Introduce jgitver-maven-plugin in existing project]]
 - [[Use a lightweight tag to change project version]]
 
+# IDE usage
+- [Use projects references for dependencies](https://github.com/jgitver/jgitver-samples/blob/eclipse-deps-doc/with-deps/README.md)
+- [[Intellij IDEA configuration]]
+
 # Continuous integration
 
 - [[native GIT aware travis-ci circle-ci]]
