@@ -4,6 +4,11 @@ __Usage guide__
 - [[Introduce jgitver-maven-plugin in existing project]]
 - [[Use a lightweight tag to change project version]]
 
+__IDE usage__
+
+- [Use projects references for dependencies](https://github.com/jgitver/jgitver-samples/blob/eclipse-deps-doc/with-deps/README.md)
+- [[Intellij IDEA configuration]]
+
 __Continuous integration__
 
 - [[native GIT aware travis-ci circle-ci]]
