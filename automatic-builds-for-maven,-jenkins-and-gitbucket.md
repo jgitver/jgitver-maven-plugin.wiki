@@ -93,9 +93,9 @@ Restart/reload nginx: `nginx -s reload`
 
 ### gitbucket
 
-Here we will use a default installation of [gitbucket](https://github.com/gitbucket/gitbucket) using version [4.18](https://github.com/gitbucket/gitbucket/releases/tag/4.18.0).
+Here we will use a default installation of [gitbucket](https://github.com/gitbucket/gitbucket) using version [4.21.2](https://github.com/gitbucket/gitbucket/releases/tag/4.21.2).
 
-Download gitbucket.war from [4.18](https://github.com/gitbucket/gitbucket/releases/download/4.18.0/gitbucket.war) release.
+Download gitbucket.war from [4.21.2](https://github.com/gitbucket/gitbucket/releases/download/4.21.2/gitbucket.war) release.
 - start gitbucket: `java -jar gitbucket.war`
 - navigate to http://gitbucket.my.pc/
 - connect using `root/root`, then create users:
@@ -221,12 +221,3 @@ Jenkins should have been informed of the PR, and should have built a version for
 jgitver should have named it accordingly
 
 ![jenkins PR](images/jenkins-gitbucket/jenkins-pr-build-jgitver.jpg)
-
-### Disclaimer
-
-with above versions of both Jenkins _(and its plugins)_ & gitbucket, Pull Requests are not built automatically.
-The webhook notification is sent, received by Jenkins **BUT** it does not trigger a build.
-
-As a workaround until it is fixed, one can configure the project in Jenkins to be scanned periodically.
-
-![periodic build](images/jenkins-gitbucket/build-periodically.jpg)
